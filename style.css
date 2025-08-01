@@ -1,0 +1,50 @@
+/* Gaya untuk header tabel */
+.at-table th {
+  background-color: #4CAF50;
+  color: white;
+  padding: 10px;
+  font-size: 14px;
+}
+
+/* Gaya untuk baris data */
+.at-table td {
+  padding: 8px;
+  font-size: 13px;
+  color: #333;
+}
+
+/* Hover effect */
+.at-table tr:hover {
+  background-color: #f2f2f2;
+}
+
+/* Gaya untuk progress bar jika kamu pakai HTML di kolom */
+.progress-bar {
+  width: 100%;
+  background-color: #e0e0e0;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress-bar-fill {
+  height: 20px;
+  background-color: #2196F3;
+  width: 70%; /* ubah sesuai progress */
+  border-radius: 20px;
+}
+
+/* Judul atau heading di atas tabel */
+.at-title {
+  font-size: 20px;
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Responsive style untuk mobile */
+@media screen and (max-width: 768px) {
+  .at-table th, .at-table td {
+    font-size: 12px;
+    padding: 6px;
+  }
+}
